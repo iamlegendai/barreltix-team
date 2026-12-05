@@ -6,6 +6,10 @@
 
 BarrelTix is a live oilfield hauling platform, built by a structured multi-agent team that works like staff in a real office under the founder's leadership.
 
+Our founder spent more than five years learning AI, then put this whole team together in under two weeks. The product repo started November 27, 2026, and since then there have been 342 pull requests opened and 130 merged.
+
+Our team also has access to more than 30 free coding models across several providers, but we deliberately run 10 at a time, because that's the number our Foreman and reviewers can check properly. Those 10 free coding bots work in parallel, and they have finished 1,150 jobs since November 27, every one checked by our Foreman before it reaches review.
+
 **Product site:** [barreltix.com](https://barreltix.com) · **Live app:** [app.barreltix.com](https://app.barreltix.com)
 
 This repository is a public showcase of how the team works. The product source stays private.
@@ -63,7 +67,7 @@ One founder leads **21 AI agents** drawn from **9 AI companies**.
 - **11 named staff bots**, running on Grok from xAI, cover the office: chief of staff, fleet lead, planning, QA, security, training, design, marketing, research, ideas, and business formation. Each has a lane. The chief of staff routes the work so the founder spends time on the calls that need him.
 - **Rig · Lead Engineer**, running on OpenAI Codex, is the main builder. He finishes features and lands them on his branches.
 - **Claude · Senior Reviewer**, from Anthropic, is the independent review gate on the exact head of a change.
-- **A free-model coder fleet** — eight distinct coding lanes that have already completed work — builds framework across additional AI companies. We do not publish which model sits on which lane.
+- **A free-model coder fleet** builds framework across additional AI companies. Eight working lanes run 10 free coding bots at a time (two lanes carry two parallel slots), and that fleet has finished 1,150 jobs since November 27. We do not publish which model sits on which lane.
 
 The founder sets the direction and the lines that never move, then trusts the team to communicate like real staff: keep each other informed, follow through, and own mistakes out loud.
 
