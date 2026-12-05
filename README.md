@@ -27,7 +27,44 @@ The production app already covers:
 
 Screens are **phone-first at 375px**, with **Help/Ayuda on every screen** and **dark mode**. Driver-facing language is English and Spanish; printed tickets stay in English.
 
-On December 4, 2026 the team shipped its first **tank-first Dispatch** release, after exact-head browser QA at 375px and 1440px, in English and Spanish, light and dark, using fictional data. That is a shipped slice with tests and review gates. It is not a claim of live fleet scale or signed-in production QA, and the driver redesign is still a draft.
+On December 4, 2026 the team shipped its first **tank-first Dispatch** rollout, after exact-head browser QA at 375px and 1440px, in English and Spanish, light and dark, using fictional data. That is a shipped slice with tests and review gates. It is not a claim of live fleet scale or signed-in production QA, and the driver redesign is still a draft.
+
+## How deep it goes
+
+This is not a simple app. BarrelTix is built for large-scale oilfield operations, and a wide set of modules is already live in production:
+
+- Dispatch workspace
+- Driver phone tickets with signatures and PDFs
+- GPS and well sites
+- BarrelChat
+- Billing, invoicing, and driver pay
+- Fleet records
+- Tank monitoring
+- Multi-company tenancy, with role-based access for dispatch, admin, owner, sales, and safety
+- English and Spanish, with Help/Ayuda on every screen
+- Offline-tolerant ticketing — a ticket can be saved on the phone and synced when the connection returns
+
+Still in progress: turn-by-turn routing and arrival times inside the app, and read-only well monitoring feeds.
+
+The engineering is built for that same depth: multi-tenant isolation, indexed queries and bounded fetches aimed at a million-user load, cross-tenant QA, exact-head review, and gated migrations and deploys. That is how the platform is built. It is not a claim that a live fleet already runs at that scale.
+
+Size of the product on merged main, as of December 5, 2026:
+
+| Measure | Count | How we counted |
+| --- | ---: | --- |
+| Database migrations | **110** | Numbered SQL files (`migration-002` through `migration-183`, with unused numbers left as gaps) |
+| Database tables | **231** | `CREATE TABLE` statements in those migrations, after applying later drops |
+| Portal routes | **54** | Hash routes in the live portal app (office, driver, and platform screens) |
+| Automated test files | **429** | Test files in the shipping tree, excluding staging, vendor bundles, and research |
+| Lines of source | **156,017** | `preview-site-v4`, `supabase`, the Cloudflare worker, and `checks`; vendor minified libraries, research, and staging folders were left out |
+
+## Built for the field: GPS and well sites
+
+Getting a driver to the right well site and the right gate is part of the live product, not a future slide.
+
+In the app today, a driver can see site details (the name, the kind of place, and notes), use the load-out or gate pin, and open driving directions to that place. An optional GPS point can be saved with the submitted ticket. The office can open a live map of trucks and locations, and see whether a truck is en route or on site. Operators can open a map for the job request.
+
+Turn-by-turn routing and arrival times inside the app itself are still in progress. Until that ships, directions open from the site to the driver's maps app, and dispatch distance is a straight-line figure, not a routed arrival time.
 
 <p align="center">
   <img src="docs/screenshots/og-image.png" alt="BarrelTix product story from the public site" width="720">
