@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.00 12.00 108.00 96.00" fill="none" role="img" aria-label="BarrelTix mark">
+  <path fill="#123A73" d="M14 20h72a10 10 0 0 1 10 10v18a12 12 0 0 0 0 24v18a10 10 0 0 1-10 10H14a10 10 0 0 1-10-10V72a12 12 0 0 0 0-24V30a10 10 0 0 1 10-10z"/>
+  <g stroke="#F26A1B" stroke-width="6" stroke-linecap="round" fill="none">
+    <line x1="26" y1="44" x2="74" y2="44"/>
+  <line x1="26" y1="60" x2="74" y2="60"/>
+  <line x1="26" y1="76" x2="58" y2="76"/>
+  </g>
+</svg>
