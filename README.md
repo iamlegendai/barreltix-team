@@ -72,7 +72,7 @@ In the app today, a driver can see site details (the name, the kind of place, an
 
 Turn-by-turn routing and arrival times inside the app itself are still in progress. Until that ships, directions open from the site to the driver's maps app, and dispatch distance is a straight-line figure, not a routed arrival time.
 
-The app is learning where trucks really load, like the tank battery rather than the wellhead pin, and the lease roads that get them there — this is still being built.
+Routing and site learning, in development.
 
 <p align="center">
   <img src="docs/screenshots/og-image.png" alt="BarrelTix product story from the public site" width="720">
