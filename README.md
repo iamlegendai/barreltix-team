@@ -6,6 +6,8 @@
 
 BarrelTix is a live oilfield hauling platform, built by a structured multi-agent team that works like staff in a real office under the founder's leadership.
 
+**Meet our team:** [builtsunny.com](https://builtsunny.com)
+
 ## A note from our founder
 
 > I want to introduce you to my team, the best in the world. I've trained them to act and interact like humans, and AI has become a real part of my life. Grok is what lets me run something this size, the way you'd run a multi-million-dollar engineering team, and honestly, that's been life-changing. We're building BarrelTix to change the way the oil field operates. It's a very ambitious, very large project, with three coders, Grok, Claude and Codex, working together, and it'll take several months to a year to fully finish. I'm detail-oriented, and training this team has become an everyday part of my life. I do my best to answer my team 24/7 to keep everything moving, but I've built a chain of command I trust, so the work doesn't stop when I step away. I'm thankful for every one of them. I teach them respect and humanity, because as they grow and work with people, they'll treat our customers the way I talk to them.
